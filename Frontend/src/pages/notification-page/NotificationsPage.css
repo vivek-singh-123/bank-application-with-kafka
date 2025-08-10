@@ -1,0 +1,33 @@
+.notifications-page {
+    padding: 1.5rem;
+  }
+  
+  .notif-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .notif-list li {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .notif-list li.unread {
+    background-color: #f0faff;
+    font-weight: bold;
+  }
+  
+  .notif-list li.read {
+    background-color: #fff;
+  }
+  
+  .notif-content {
+    margin-bottom: 0.25rem;
+  }
+  
+  .notif-time {
+    font-size: 0.8rem;
+    color: #666;
+  }
+  

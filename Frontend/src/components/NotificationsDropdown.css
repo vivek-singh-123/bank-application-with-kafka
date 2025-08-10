@@ -1,0 +1,87 @@
+.notifications-container {
+    position: relative;
+    display: inline-block;
+    margin-left: 1rem;
+  }
+  
+  .bell-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: relative;
+  }
+  
+  .badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #e74c3c;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.75rem;
+  }
+  
+  .notifications-dropdown {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    width: 300px;
+    max-height: 400px;
+    overflow-y: auto;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1000;
+  }
+  
+  .no-notifs {
+    padding: 1rem;
+    text-align: center;
+    color: #555;
+  }
+  
+  .notif-item {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+  }
+  .notif-item:last-child {
+    border-bottom: none;
+  }
+  
+  .notif-item.unread {
+    background-color: #ecf7ff;
+    font-weight: bold;
+  }
+  .notif-item.read {
+    background-color: white;
+  }
+  
+  .notif-message {
+    margin-bottom: 0.25rem;
+  }
+  .notif-time {
+    font-size: 0.75rem;
+    color: #888;
+  }
+  .view-all-btn {
+    background: none;
+    border: none;
+    color: blue;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none; /* prevent underline */
+    outline: none;         /* prevent focus outline */
+  }
+  
+  .view-all-btn:hover,
+  .view-all-btn:focus,
+  .view-all-btn:active {
+    color: blue !important;
+    background: none !important;
+    text-decoration: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+  
+  

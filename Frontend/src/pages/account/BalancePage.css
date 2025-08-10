@@ -1,0 +1,15 @@
+.balance-container {
+    text-align: center;
+    padding: 2rem;
+  }
+  .balance-heading {
+    font-size: 2rem;
+    color: #004d99;
+    margin-bottom: 1rem;
+  }
+  .balance-amount {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #0066cc;
+  }
+  

@@ -1,0 +1,32 @@
+// src/main/java/com/example/model/UserLogin.java
+package com.myproject.model;
+
+public class UserLogin {
+    private String userId;
+    private String password;
+
+    // Constructors
+    public UserLogin() {}
+
+    public UserLogin(String userId, String password) {
+        this.userId = userId;
+        this.password = password;
+    }
+
+    // Getters and Setters
+    public String getUserId() {
+        return userId;
+    }
+
+    public void setUserId(String userId) {
+        this.userId = userId;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
+}

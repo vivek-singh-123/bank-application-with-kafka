@@ -1,0 +1,62 @@
+.rules-page {
+    display: flex;
+    height: calc(100vh - 60px);
+  }
+  
+  .rules-list {
+    width: 200px;
+    border-right: 1px solid #ddd;
+    padding: 1rem;
+    box-sizing: border-box;
+  }
+  
+  .rules-list ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .rules-list li {
+    padding: 0.5rem;
+    cursor: pointer;
+  }
+  
+  .rules-list li.active {
+    background: #007bff;
+    color: white;
+  }
+  
+  .rules-list button {
+    margin-top: 1rem;
+    width: 100%;
+  }
+  
+  .rules-editor {
+    flex: 1;
+    padding: 1rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .rules-editor textarea {
+    flex: 1;
+    width: 100%;
+    font-family: monospace;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .editor-actions {
+    display: flex;
+    align-items: center;
+  }
+  
+  .editor-actions button {
+    padding: 0.5rem 1rem;
+  }
+  
+  .editor-actions .status {
+    margin-left: 1rem;
+    font-style: italic;
+  }
+  

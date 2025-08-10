@@ -1,0 +1,22 @@
+.home-header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.home-header h1 {
+  margin-bottom: 2rem;
+}
+
+.buttons-row {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.auth-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
